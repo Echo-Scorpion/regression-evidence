@@ -1,0 +1,17 @@
+{
+  "status": "review",
+  "checks": [
+    {
+      "case": "DRAW-2",
+      "variant": "wide",
+      "status": "missing",
+      "history": []
+    },
+    {
+      "case": "LOT-3",
+      "variant": "core",
+      "status": "missing",
+      "history": []
+    }
+  ]
+}

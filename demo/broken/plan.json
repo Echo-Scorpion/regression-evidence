@@ -1,0 +1,151 @@
+{
+  "build": "f43148706d0522961bf6ece083d44e3773caddc26d71d91f3f2517c09f0f08c9",
+  "generation": 1,
+  "required": [
+    {
+      "case": "VIEW-7",
+      "claim": {
+        "checkpoints": [
+          "initial",
+          "reconnect",
+          "late response",
+          "settled"
+        ],
+        "expect": "kept-current",
+        "kind": "replay",
+        "scenario": "delayed response",
+        "subject": "inventory after reconnect"
+      },
+      "classname": "inventory",
+      "name": "keeps newest revision",
+      "slot": "wide",
+      "suite": "screen.spec.cjs"
+    },
+    {
+      "case": "VIEW-7",
+      "claim": {
+        "checkpoints": [
+          "initial",
+          "reconnect",
+          "late response",
+          "settled"
+        ],
+        "expect": "kept-current",
+        "kind": "replay",
+        "scenario": "delayed response",
+        "subject": "inventory after reconnect"
+      },
+      "classname": "inventory",
+      "name": "keeps newest revision",
+      "slot": "phone",
+      "suite": "screen.spec.cjs"
+    },
+    {
+      "case": "POST-4",
+      "claim": {
+        "checkpoints": [
+          "reply lost after commit",
+          "restart and retry",
+          "one durable effect"
+        ],
+        "expect": "applied-once",
+        "kind": "recovery",
+        "scenario": "lost acknowledgement",
+        "subject": "packaged service"
+      },
+      "classname": "check_service.py",
+      "name": "check_service.py::test_recover",
+      "slot": "service",
+      "suite": "pytest"
+    },
+    {
+      "case": "WORK-3",
+      "claim": {
+        "checkpoints": [
+          "same workload",
+          "known control",
+          "candidate output"
+        ],
+        "expect": "eligible-to-measure",
+        "kind": "benchmark",
+        "scenario": "equivalent workload",
+        "subject": "three input rows"
+      },
+      "classname": "check_service.py",
+      "name": "check_service.py::test_workload",
+      "slot": "service",
+      "suite": "pytest"
+    },
+    {
+      "case": "API-1",
+      "claim": {
+        "checkpoints": [
+          "passing control",
+          "rejected payload"
+        ],
+        "expect": "break-detected",
+        "kind": "api",
+        "scenario": "old reader and new payload",
+        "subject": "strict-v1"
+      },
+      "classname": "compatibility",
+      "name": "strict v1 reads candidate",
+      "slot": "clients",
+      "suite": "contract.test.mjs"
+    },
+    {
+      "case": "API-2",
+      "claim": {
+        "checkpoints": [
+          "passing control",
+          "accepted payload"
+        ],
+        "expect": "compatible",
+        "kind": "api",
+        "scenario": "new reader and old payload",
+        "subject": "tolerant-v2"
+      },
+      "classname": "compatibility",
+      "name": "candidate reads v1",
+      "slot": "clients",
+      "suite": "contract.test.mjs"
+    }
+  ],
+  "revision": "r8",
+  "run": "lab-broken",
+  "slots": [
+    {
+      "environment": "chromium-1024x768",
+      "profile": "playwright-1.58.2-json",
+      "runner": "playwright",
+      "shard": "1/1",
+      "slot": "wide",
+      "variant": "wide"
+    },
+    {
+      "environment": "chromium-390x844",
+      "profile": "playwright-1.58.2-json",
+      "runner": "playwright",
+      "shard": "1/1",
+      "slot": "phone",
+      "variant": "phone"
+    },
+    {
+      "environment": "python",
+      "profile": "pytest-9.0.2-events-1",
+      "runner": "pytest",
+      "shard": "1/1",
+      "slot": "service",
+      "variant": "packaged"
+    },
+    {
+      "environment": "node",
+      "profile": "vitest-4.0.18-observer-1",
+      "runner": "vitest",
+      "shard": "1/1",
+      "slot": "clients",
+      "variant": "js"
+    }
+  ],
+  "test_sha256": "9dcba0757b9041140b170caa497c63ac8bbe3a9a1ac208c6c49fc12443eba10a"
+}

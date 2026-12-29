@@ -1,0 +1,15 @@
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="0" skipped="2" tests="7">
+    <testcase classname="check_service" name="test_recover" />
+    <testcase classname="check_service" name="test_workload" />
+    <testcase classname="check_service" name="test_parameter[phone]">
+      <skipped />
+    </testcase>
+    <testcase classname="check_service" name="test_parameter[wide]" />
+    <testcase classname="check_service" name="test_expected">
+      <skipped />
+    </testcase>
+    <testcase classname="check_service" name="test_unexpected_success" />
+    <testcase classname="check_service" name="test_deliberate_retry" />
+  </testsuite>
+</testsuites>

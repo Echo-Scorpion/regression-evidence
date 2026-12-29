@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regression-evidence"
+version = "0.1.0"
+description = "Review local regression test execution, build identity and behavioral evidence."
+readme = "docs/package.md"
+authors = [{name = "Echo-Scorpion"}]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY.md"]
+requires-python = ">=3.13"
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Repository = "https://github.com/Echo-Scorpion/regression-evidence"
+Documentation = "https://github.com/Echo-Scorpion/regression-evidence/blob/main/docs/usage.md"
+Issues = "https://github.com/Echo-Scorpion/regression-evidence/issues"
+
+[project.scripts]
+regression-evidence = "regression_evidence.cli:main"
+
+[tool.setuptools]
+packages = ["regression_evidence", "regression_evidence.adapters"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+regression_evidence = ["py.typed"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+extend-exclude = ["tools/fiction", "work", "dist", "demo"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+ignore = ["B905"]
+
+[tool.mypy]
+python_version = "3.13"
+check_untyped_defs = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

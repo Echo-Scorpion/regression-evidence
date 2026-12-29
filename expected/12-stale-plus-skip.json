@@ -1,0 +1,13 @@
+{
+  "status": "review",
+  "checks": [
+    {
+      "case": "DRAW-2",
+      "variant": "phone",
+      "status": "skipped",
+      "history": [
+        "skipped"
+      ]
+    }
+  ]
+}

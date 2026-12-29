@@ -1,0 +1,77 @@
+{
+  "format": "pytest-events-1",
+  "sessions": [
+    {
+      "deselected": [
+        "check_service.py::test_recover",
+        "check_service.py::test_workload",
+        "check_service.py::test_parameter[phone]",
+        "check_service.py::test_parameter[wide]",
+        "check_service.py::test_expected",
+        "check_service.py::test_unexpected_success"
+      ],
+      "errors": [],
+      "events": [
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "call",
+          "status": "failed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        }
+      ],
+      "exit": 1,
+      "pytest": "9.0.2",
+      "selected": [
+        "check_service.py::test_deliberate_retry"
+      ]
+    },
+    {
+      "deselected": [
+        "check_service.py::test_recover",
+        "check_service.py::test_workload",
+        "check_service.py::test_parameter[phone]",
+        "check_service.py::test_parameter[wide]",
+        "check_service.py::test_expected",
+        "check_service.py::test_unexpected_success"
+      ],
+      "errors": [],
+      "events": [
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "call",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        }
+      ],
+      "exit": 0,
+      "pytest": "9.0.2",
+      "selected": [
+        "check_service.py::test_deliberate_retry"
+      ]
+    }
+  ]
+}

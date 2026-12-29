@@ -1,0 +1,59 @@
+{
+  "attempt": 1,
+  "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+  "case": "VIEW-7",
+  "checkpoints": [
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 0,
+          "revision": 8
+        },
+        "quantity": 0,
+        "revision": 8,
+        "width": 390
+      },
+      "id": "initial",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 3,
+        "revision": 9,
+        "width": 390
+      },
+      "id": "reconnect",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 0,
+          "revision": 8
+        },
+        "quantity": 0,
+        "revision": 8,
+        "width": 390
+      },
+      "id": "late response",
+      "status": "failed"
+    }
+  ],
+  "disposition": "stale-visible",
+  "generation": 1,
+  "kind": "replay",
+  "locator": "suites[0].suites[0].specs[0].tests[0].results[0]",
+  "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+  "report_sha256": "d926c4555c05d9c5d794d7c01f433c263f48144cce46566b122f64f6a88afd2e",
+  "revision": "r10",
+  "run": "lab-relapse",
+  "scenario": "delayed response",
+  "slot": "phone",
+  "subject": "inventory after reconnect",
+  "variant": "phone",
+  "version": 1
+}

@@ -1,0 +1,25 @@
+- | missing | -
+rP1 | missing | -
+vP1 | missing | -
+uP1 | missing | -
+cP1 | missing | -
+nP1 | missing | -
+oP1 | stale | -
+oF2 rP1 oP1 | stale | -
+P1 P1 | ambiguous | -
+F1 P1 | ambiguous | -
+P2 S2 P1 | ambiguous | -
+F1 | failed | F
+S1 | skipped | S
+F2 P1 | failed | PF
+S2 P1 | skipped | PS
+P2 F1 | retried | FP
+S1 P2 | retried | SP
+P10 S2 P1 | retried | PSP
+oP3 F2 P1 nP2 | failed | PF
+S10 F2 P1 oP10 | skipped | PFS
+P1 | passed | P
+P2 P1 | passed | PP
+oF1 P1 | passed | P
+oS2 P2 P1 vF1 | passed | PP
+rF1 vS1 uF1 cS1 nF1 P1 | passed | P

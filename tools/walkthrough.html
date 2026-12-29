@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Did the phone fix hold? · Regression evidence</title>
+<style>/*STYLE*/
+a{color:#005a67;text-underline-offset:3px}
+header{position:relative;overflow:hidden}
+header p{max-width:40em}header a{color:white}
+.timeline,.ticks{display:grid;grid-template-columns:1.35fr repeat(3,1fr);align-items:center;gap:10px;padding:12px 8px}
+.ticks{font-size:.82rem;color:var(--muted);font-weight:650;padding-top:0;text-align:center}
+.ticks span:first-child{text-align:left}
+.timeline{color:var(--ink);text-decoration:none;position:relative;border-top:1px solid var(--hair)}
+.timeline:hover,.step:hover{background:#edf4f6}
+.timeline span{text-align:center;padding:7px;border-radius:7px;font-weight:700;background:#f2f5f6;font-size:1.25rem}
+.timeline small{display:block;font-size:.78rem;letter-spacing:0;text-transform:none;font-weight:520}
+.timeline span.bad{color:#922338;background:#fce8e7}
+.timeline span.ok{color:#005741;background:#ddf4eb}
+.cardset{display:none}
+.check,.step span:first-child{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.check{padding:13px 0}.check+.check{border-top:1px solid var(--hair)}
+.check code{color:#155163;font-weight:600;background:#edf5f7;padding:5px 10px;border-radius:6px}
+.note{border-left:4px solid #b85a03;background:#fff6e5;color:#633500;padding:12px 17px;margin:10px 0 0}
+p+p{margin-top:10px}
+.steps{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:16px 0}
+.steps a{color:var(--ink);display:block;text-decoration:none;border:1px solid var(--hair);border-radius:10px;background:white;padding:18px 20px}
+.steps a strong{display:block;font-size:1.04em;text-decoration:underline;text-underline-offset:4px;color:#005a67;margin-bottom:8px}
+.steps a:hover{border-color:var(--good)}
+pre{white-space:pre-wrap;line-height:1.8;color:#d2eee6;background:var(--ink);padding:16px;border-radius:8px;overflow-wrap:anywhere}
+article h3{margin:14px 0 4px}
+@media(max-width:690px){.tablegraph{display:none}.cardset{display:block}.steps{grid-template-columns:1fr}
+.step{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.step+.step{border-top:1px solid var(--hair)}.step span:first-child{font-weight:700;color:#005a67}
+.step .bad{color:var(--bad)}.step .ok{color:var(--good)}
+.step span:last-child{font-size:.92em;color:var(--muted)}}
+@media print{.tablegraph{display:block}.cardset{display:none}pre{background:white;color:var(--ink)}}
+</style></head>
+<body><main>
+<div class="mast"><b>Regression evidence</b><span>Offline walkthrough · Fictional data</span></div>
+<header>
+<div class="eyebrow">VIEW-7 · Three packaged builds</div>
+<h1>Did the phone fix hold?</h1>
+<p>Yes, on the corrected build. A late response briefly showed an old stock count on phone. The same browser test caught the original defect and its deliberate return. The wide view passed every time.</p>
+<div class="badges"><p><strong>3</strong> builds</p><p><strong>2</strong> viewports</p><p><strong>1</strong> unchanged test plan</p></div>
+</header>
+<h2>What the phone displayed</h2>
+<article><div class="tablegraph">
+<div class="ticks"><span>Open a review</span><span>Before update</span><span>Reconnect</span><span>Late response</span></div>
+<!--GRAPHS--></div>
+<div class="cardset"><p>All three views started at revision 8 with zero items and reconnected at revision 9 with three items.</p><!--CARDS--></div>
+<p class="note">The final screen can hide the defect. The test inspects the screen immediately after a delayed revision 8 arrives. It must still show revision 9 and three items.</p>
+</article>
+<div class="steps">
+<a href="disrupted.html"><strong>Investigate a delivery fault →</strong>Two copies of a wide result arrived. The phone report points to an older build. Find the missing current job.</a>
+<a href="fixed.html"><strong>Inspect the corrected build →</strong>Read six execution results, their evidence files and the exact claims established by each test.</a>
+</div>
+<h2>What a passing test actually proved</h2>
+<p>The corrected build supplies all the requested evidence. One passing test confirms that an older client rejects a changed payload. The release owner must decide how to handle the break.</p>
+<article><!--CLAIMS--></article>
+<h2>Reproduce the conclusion</h2>
+<article>
+<p>From the project root, use Python 3.13 or 3.14. Each command reads the saved local packets. It does not start the runners.</p>
+<pre>python app.py explain demo/disrupted
+python app.py prove demo/broken demo/fixed demo/relapse --case VIEW-7 --variant phone --checkpoint "late response" --defect stale-visible</pre>
+<p>Expect <code>review</code> for the delivery fault and <code>demonstrated</code> for the controlled comparison.</p>
+<details><summary>Original phone observations and test definitions</summary>
+<div class="detail">
+<p><a href="broken/phone-view.json">Original</a> · <a href="fixed/phone-view.json">Corrected</a> · <a href="relapse/phone-view.json">Reintroduced</a> · <a href="fixed/plan.json">Required matrix</a></p>
+<p class="muted">Recorded test definitions, SHA-256</p><code><!--HASH--></code>
+</div></details>
+</article>
+<footer>Fictional captures for local evaluation. Release authorization stays with the owner.</footer>
+</main></body></html>

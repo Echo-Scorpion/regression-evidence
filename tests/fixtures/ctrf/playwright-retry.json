@@ -1,0 +1,30 @@
+{
+  "specVersion": "0.3.0",
+  "runId": "fixture-1",
+  "results": {
+    "tool": {"name": "playwright"},
+    "environment": {"commit": "v9"},
+    "summary": {"tests": 2, "passed": 2, "skipped": 0},
+    "tests": [
+      {
+        "testId": "trial-drawing",
+        "name": "trace",
+        "suite": ["wide", "shape.spec.js", "drawing"],
+        "status": "passed",
+        "rawStatus": "passed",
+        "flaky": true,
+        "retries": 1,
+        "retryAttempts": [{"attempt": 1, "status": "failed"}]
+      },
+      {
+        "testId": "trial-search",
+        "name": "trace",
+        "suite": ["wide", "shape.spec.js", "search"],
+        "status": "passed",
+        "rawStatus": "passed",
+        "flaky": false,
+        "retries": 0
+      }
+    ]
+  }
+}

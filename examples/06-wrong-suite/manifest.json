@@ -1,0 +1,22 @@
+{
+  "revision": "v9",
+  "required": [
+    {
+      "case": "DRAW-2",
+      "runner": "browser",
+      "variant": "wide",
+      "suite": "drawing",
+      "classname": "Sheet",
+      "name": "stays current"
+    }
+  ],
+  "runs": [
+    {
+      "runner": "browser",
+      "variant": "wide",
+      "attempt": 1,
+      "revision": "v9",
+      "file": "run-1.xml"
+    }
+  ]
+}

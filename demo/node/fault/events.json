@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "column": 3,
+      "failure": "testCodeFailure",
+      "file": "stock.test.mjs",
+      "kind": "test",
+      "level": 1,
+      "line": 6,
+      "name": "trace [phone]",
+      "result": "test:fail",
+      "skip": false,
+      "todo": false
+    },
+    {
+      "column": 3,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "test",
+      "level": 1,
+      "line": 7,
+      "name": "trace [wide]",
+      "result": "test:pass",
+      "skip": false,
+      "todo": false
+    },
+    {
+      "column": 6,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "test",
+      "level": 1,
+      "line": 8,
+      "name": "disabled",
+      "result": "test:pass",
+      "skip": true,
+      "todo": false
+    },
+    {
+      "column": 6,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "test",
+      "level": 1,
+      "line": 9,
+      "name": "pending",
+      "result": "test:pass",
+      "skip": false,
+      "todo": true
+    },
+    {
+      "column": 1,
+      "failure": "subtestsFailed",
+      "file": "stock.test.mjs",
+      "kind": "suite",
+      "level": 0,
+      "line": 5,
+      "name": "shipment",
+      "result": "test:fail",
+      "skip": false,
+      "todo": false
+    },
+    {
+      "column": 3,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "test",
+      "level": 1,
+      "line": 12,
+      "name": "trace [phone]",
+      "result": "test:pass",
+      "skip": false,
+      "todo": false
+    },
+    {
+      "column": 1,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "suite",
+      "level": 0,
+      "line": 11,
+      "name": "unrelated",
+      "result": "test:pass",
+      "skip": false,
+      "todo": false
+    }
+  ],
+  "format": "node-events-1",
+  "node": "25.2.1",
+  "summary": {
+    "counts": {
+      "cancelled": 0,
+      "failed": 1,
+      "passed": 2,
+      "skipped": 1,
+      "suites": 2,
+      "tests": 5,
+      "todo": 1,
+      "topLevel": 2
+    },
+    "success": false
+  }
+}

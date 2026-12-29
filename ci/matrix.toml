@@ -1,0 +1,6 @@
+# Sequential checks used locally and in GitHub Actions.
+python = ["3.13", "3.14"]
+minimum_tests = 117
+required_cases = 13
+profiles = ["pytest", "playwright", "vitest", "node"]
+release_steps = ["broken", "fixed", "relapse"]

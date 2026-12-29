@@ -1,0 +1,22 @@
+{
+  "revision": "v9",
+  "required": [
+    {
+      "case": "LOT-3",
+      "runner": "python",
+      "variant": "core",
+      "suite": "lot",
+      "classname": "Transfer",
+      "name": "balanced"
+    }
+  ],
+  "runs": [
+    {
+      "runner": "python",
+      "variant": "core",
+      "attempt": 1,
+      "revision": "v9",
+      "file": "run-1.xml"
+    }
+  ]
+}

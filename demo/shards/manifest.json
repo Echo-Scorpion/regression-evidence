@@ -1,0 +1,42 @@
+{
+  "artifact": "sample.zip",
+  "plan": "plan.json",
+  "plan_sha256": "89c3caab3ea703b06061fd2722c6f2e464d5e02057cc4fff005a361c47ebf591",
+  "runs": [
+    {
+      "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+      "environment": "chromium-390x844",
+      "file": "part-1.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "89c3caab3ea703b06061fd2722c6f2e464d5e02057cc4fff005a361c47ebf591",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r9",
+      "run": "sharded-lab",
+      "runner": "playwright",
+      "sha256": "95b617fd435ecb9353838f34d82619fb0e501a0a64992cbb9f4fcdc7bc0dc189",
+      "shard": "1/2",
+      "slot": "part-1",
+      "state": "finished",
+      "variant": "phone"
+    },
+    {
+      "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+      "environment": "chromium-390x844",
+      "file": "part-2.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "89c3caab3ea703b06061fd2722c6f2e464d5e02057cc4fff005a361c47ebf591",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r9",
+      "run": "sharded-lab",
+      "runner": "playwright",
+      "sha256": "62ef1c34f6768a7bc5a97ddf9e1f9d56a3600d499a8af84d883430fd6ff8429a",
+      "shard": "2/2",
+      "slot": "part-2",
+      "state": "finished",
+      "variant": "phone"
+    }
+  ],
+  "version": 2
+}

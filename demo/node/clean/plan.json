@@ -1,0 +1,26 @@
+{
+  "build": "ab06f38d18b94c8abe5e7d1e13a72641ec49af4fe8c2403876a8f57b7e19b6e3",
+  "generation": 1,
+  "required": [
+    {
+      "case": "SHIP-1",
+      "classname": "shipment",
+      "name": "trace [phone]",
+      "slot": "phone",
+      "suite": "stock.test.mjs"
+    }
+  ],
+  "revision": "fixture-clean",
+  "run": "node-clean",
+  "slots": [
+    {
+      "environment": "node",
+      "profile": "node-25.2.1-events-1",
+      "runner": "node",
+      "shard": "1/1",
+      "slot": "phone",
+      "variant": "phone"
+    }
+  ],
+  "test_sha256": "a5ec868ac60ea62b8ea442ac7be6e1ee1ae23f23a82c52a771912efd45faadad"
+}

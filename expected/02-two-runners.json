@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "case": "DRAW-2",
+      "variant": "wide",
+      "status": "passed",
+      "history": [
+        "passed"
+      ]
+    },
+    {
+      "case": "LOT-3",
+      "variant": "core",
+      "status": "passed",
+      "history": [
+        "passed"
+      ]
+    }
+  ]
+}

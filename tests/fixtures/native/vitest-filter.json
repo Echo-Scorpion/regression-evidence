@@ -1,0 +1,67 @@
+{
+  "errors": 0,
+  "reason": "passed",
+  "rows": [
+    {
+      "expectedFailure": false,
+      "file": "contract.test.mjs",
+      "flaky": null,
+      "groups": [
+        "compatibility"
+      ],
+      "name": "strict v1 reads candidate",
+      "repeatCount": null,
+      "retryCount": null,
+      "state": "skipped"
+    },
+    {
+      "expectedFailure": false,
+      "file": "contract.test.mjs",
+      "flaky": false,
+      "groups": [
+        "compatibility"
+      ],
+      "name": "candidate reads v1",
+      "repeatCount": 0,
+      "retryCount": 0,
+      "state": "passed"
+    },
+    {
+      "expectedFailure": false,
+      "file": "contract.test.mjs",
+      "flaky": null,
+      "groups": [
+        "diagnostics"
+      ],
+      "name": "deliberate retry",
+      "repeatCount": null,
+      "retryCount": null,
+      "state": "skipped"
+    },
+    {
+      "expectedFailure": false,
+      "file": "contract.test.mjs",
+      "flaky": null,
+      "groups": [
+        "diagnostics"
+      ],
+      "name": "optional phone",
+      "repeatCount": null,
+      "retryCount": null,
+      "state": "skipped"
+    },
+    {
+      "expectedFailure": true,
+      "file": "contract.test.mjs",
+      "flaky": null,
+      "groups": [
+        "diagnostics"
+      ],
+      "name": "known break",
+      "repeatCount": null,
+      "retryCount": null,
+      "state": "skipped"
+    }
+  ],
+  "vitest": "4.0.18"
+}

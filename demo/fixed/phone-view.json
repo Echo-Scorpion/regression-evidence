@@ -1,0 +1,72 @@
+{
+  "attempt": 1,
+  "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+  "case": "VIEW-7",
+  "checkpoints": [
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 0,
+          "revision": 8
+        },
+        "quantity": 0,
+        "revision": 8,
+        "width": 390
+      },
+      "id": "initial",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 3,
+        "revision": 9,
+        "width": 390
+      },
+      "id": "reconnect",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 0,
+        "revision": 8,
+        "width": 390
+      },
+      "id": "late response",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 3,
+        "revision": 9,
+        "width": 390
+      },
+      "id": "settled",
+      "status": "passed"
+    }
+  ],
+  "disposition": "kept-current",
+  "generation": 1,
+  "kind": "replay",
+  "locator": "suites[0].suites[0].specs[0].tests[0].results[0]",
+  "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+  "report_sha256": "9427357530b333063f3d49ec58c44f8a46cfbd1f0b3fcde52091e328b96e09ce",
+  "revision": "r9",
+  "run": "lab-fixed",
+  "scenario": "delayed response",
+  "slot": "phone",
+  "subject": "inventory after reconnect",
+  "variant": "phone",
+  "version": 1
+}

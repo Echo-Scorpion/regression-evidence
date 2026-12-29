@@ -1,0 +1,37 @@
+{
+  "attempt": 1,
+  "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+  "case": "API-2",
+  "checkpoints": [
+    {
+      "evidence": {
+        "part": "ANVIL",
+        "quantity": 3,
+        "revision": 9
+      },
+      "id": "passing control",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "part": "ANVIL",
+        "quantity": 3
+      },
+      "id": "accepted payload",
+      "status": "passed"
+    }
+  ],
+  "disposition": "compatible",
+  "generation": 1,
+  "kind": "api",
+  "locator": "rows[1]",
+  "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+  "report_sha256": "0c2ba5509a8a9fe61dd03d50e8cd4c7f991734c78422090a21e244356dbb7680",
+  "revision": "r10",
+  "run": "lab-relapse",
+  "scenario": "new reader and old payload",
+  "slot": "clients",
+  "subject": "tolerant-v2",
+  "variant": "js",
+  "version": 1
+}

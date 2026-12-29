@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Packet digests and the stored runner exports cover exact bytes.
+demo/** -text
+tests/fixtures/** -text
+*.zip binary
+*.png binary

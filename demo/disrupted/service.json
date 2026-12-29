@@ -1,0 +1,148 @@
+{
+  "format": "pytest-events-1",
+  "sessions": [
+    {
+      "deselected": [],
+      "errors": [],
+      "events": [
+        {
+          "nodeid": "check_service.py::test_recover",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_recover",
+          "phase": "call",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_recover",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_workload",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_workload",
+          "phase": "call",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_workload",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_parameter[phone]",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_parameter[phone]",
+          "phase": "call",
+          "status": "skipped",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_parameter[phone]",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_parameter[wide]",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_parameter[wide]",
+          "phase": "call",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_parameter[wide]",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_expected",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_expected",
+          "phase": "call",
+          "status": "skipped",
+          "xfail": true
+        },
+        {
+          "nodeid": "check_service.py::test_expected",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_unexpected_success",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_unexpected_success",
+          "phase": "call",
+          "status": "passed",
+          "xfail": true
+        },
+        {
+          "nodeid": "check_service.py::test_unexpected_success",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "setup",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "call",
+          "status": "passed",
+          "xfail": false
+        },
+        {
+          "nodeid": "check_service.py::test_deliberate_retry",
+          "phase": "teardown",
+          "status": "passed",
+          "xfail": false
+        }
+      ],
+      "exit": 0,
+      "pytest": "9.0.2",
+      "selected": [
+        "check_service.py::test_recover",
+        "check_service.py::test_workload",
+        "check_service.py::test_parameter[phone]",
+        "check_service.py::test_parameter[wide]",
+        "check_service.py::test_expected",
+        "check_service.py::test_unexpected_success",
+        "check_service.py::test_deliberate_retry"
+      ]
+    }
+  ]
+}

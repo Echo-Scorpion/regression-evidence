@@ -1,0 +1,11 @@
+{
+  "status": "review",
+  "checks": [
+    {
+      "case": "LOT-3",
+      "variant": "core",
+      "status": "missing",
+      "history": []
+    }
+  ]
+}

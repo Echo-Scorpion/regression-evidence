@@ -1,0 +1,1 @@
+<testsuites><testsuite name="drawing"><testcase classname="Sheet" name="stays current"><error message="Synthetic result" /></testcase></testsuite><testsuite name="search"><testcase classname="Sheet" name="stays current" /></testsuite></testsuites>

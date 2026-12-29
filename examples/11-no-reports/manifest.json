@@ -1,0 +1,22 @@
+{
+  "revision": "v9",
+  "required": [
+    {
+      "case": "DRAW-2",
+      "runner": "browser",
+      "variant": "wide",
+      "suite": "drawing",
+      "classname": "Sheet",
+      "name": "stays current"
+    },
+    {
+      "case": "LOT-3",
+      "runner": "python",
+      "variant": "core",
+      "suite": "lot",
+      "classname": "Transfer",
+      "name": "balanced"
+    }
+  ],
+  "runs": []
+}

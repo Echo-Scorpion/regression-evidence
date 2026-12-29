@@ -1,0 +1,25 @@
+{
+  "artifact": "product.txt",
+  "plan": "plan.json",
+  "plan_sha256": "ebc9a2742e382b25bc015b770a807474cebd36f2972cec07431b9ae495e9f3e3",
+  "runs": [
+    {
+      "build": "ab06f38d18b94c8abe5e7d1e13a72641ec49af4fe8c2403876a8f57b7e19b6e3",
+      "environment": "node",
+      "file": "events.json",
+      "generation": 1,
+      "history": "single",
+      "plan_sha256": "ebc9a2742e382b25bc015b770a807474cebd36f2972cec07431b9ae495e9f3e3",
+      "profile": "node-25.2.1-events-1",
+      "revision": "fixture-clean",
+      "run": "node-clean",
+      "runner": "node",
+      "sha256": "7de491fc698341ac1c553f9a5603c81f41c3005dfc02a66d49feef5917d90e1c",
+      "shard": "1/1",
+      "slot": "phone",
+      "state": "finished",
+      "variant": "phone"
+    }
+  ],
+  "version": 2
+}

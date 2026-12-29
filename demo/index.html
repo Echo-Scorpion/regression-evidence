@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Did the phone fix hold? · Regression evidence</title>
+<style>
+:root{font-family:ui-sans-serif,system-ui,"Segoe UI",sans-serif;color:#182f3c;background:#f3f5f5;
+--ink:#112e3e;--muted:#456070;--hair:#d2dddf;--good:#006b58;--warn:#8c4700;--bad:#a02934}
+*{box-sizing:border-box}body{margin:0;font-size:16px;line-height:1.55}
+main{max-width:1060px;margin:auto;padding:34px clamp(16px,4vw,48px) 60px}
+header{background:var(--ink);color:white;border-radius:14px;padding:clamp(20px,4vw,40px)}
+aside,h2,summary,.mast,.badges{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mast{justify-content:space-between;margin-bottom:24px;font-size:.9rem;font-weight:650}
+.mast b:before{content:'✓';display:inline-grid;place-items:center;width:24px;height:24px;
+background:var(--good);color:white;border-radius:7px;margin-right:9px}
+small,.eyebrow{font-weight:650;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+header .eyebrow{color:#afd9d3}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.95rem,4vw,2.9rem);letter-spacing:-.035em;line-height:1.14;margin:8px 0 16px}
+h2{font-size:1.12rem;letter-spacing:-.015em;margin:28px 0 12px}
+h3{font-size:1rem}header p{color:#d3e3e9}main,code{overflow-wrap:anywhere}
+.badges{margin-top:23px;gap:16px 32px} .badges strong{font-size:1.5rem;color:white;margin-right:5px}
+article,details,.panel{background:white;border:1px solid var(--hair);border-radius:10px;margin:10px 0;padding:17px 20px}
+summary{cursor:pointer}summary:after{content:'+';font-size:1.2rem;margin-left:auto}
+details[open]>summary:after{content:'−'}
+summary:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #3781bc;outline-offset:4px}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.86rem}code{font-weight:500}
+aside{border-left:4px solid #bc6e25;background:#fff4df;color:#663700;padding:12px 15px;margin:8px 0}
+.pill{display:inline-block;padding:3px 10px;background:#fcebd4;color:var(--warn);font-weight:700;
+border-radius:5px;font-size:.80rem;text-transform:uppercase;letter-spacing:.025em}
+.passed{background:#d9f2eb;color:var(--good)}.failed,.ambiguous{background:#ffe8e6;color:var(--bad)}
+.title{font-weight:700}.muted,footer{color:var(--muted);font-size:.92rem}
+.detail{border-top:1px solid var(--hair);padding-top:14px;margin-top:14px}
+.detail p{margin:8px 0}.event{padding:8px 12px;background:#f4f7f8;margin-top:5px;border-radius:6px}
+.claim{border-left:3px solid #bc6e25;padding:5px 16px;margin-top:14px;background:#fff8ec}
+.claim.supported{border-color:var(--good);background:#eff8f5}
+.claim p,.claim h3{margin:.35em 0}.claim h3{font-size:.93rem}
+.provenance{display:grid;gap:8px;margin-top:14px;padding:14px 18px}
+.provenance code{font-size:.82rem}.meta{color:#456070;margin-top:.5em;font-size:.88rem}
+.file{display:grid;grid-template-columns:1fr 3fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.file:last-child{border-bottom:0}.file code{min-width:0}
+summary .focus{font-size:.92rem;font-weight:600;color:var(--ink);margin-left:auto}
+summary .focus + span{margin-left:0}details>summary:after{margin-left:0}summary .title{flex-grow:1}
+footer{margin-top:28px}footer p{margin:.5em 0}
+@media(max-width:620px){.mast{gap:4px} main{padding-top:18px}summary code{flex-basis:100%}
+article,details{padding:14px}.badges{gap:10px}.file{grid-template-columns:1fr;gap:2px}
+summary .focus{margin-left:0}}
+@media print{body,header,main,header p,header .eyebrow,.badges strong{color:#172d37;background:white}
+main,header{padding:0}summary:after{display:none}details,article{break-inside:avoid}details>*{display:block}}
+
+a{color:#005a67;text-underline-offset:3px}
+header{position:relative;overflow:hidden}
+header p{max-width:40em}header a{color:white}
+.timeline,.ticks{display:grid;grid-template-columns:1.35fr repeat(3,1fr);align-items:center;gap:10px;padding:12px 8px}
+.ticks{font-size:.82rem;color:var(--muted);font-weight:650;padding-top:0;text-align:center}
+.ticks span:first-child{text-align:left}
+.timeline{color:var(--ink);text-decoration:none;position:relative;border-top:1px solid var(--hair)}
+.timeline:hover,.step:hover{background:#edf4f6}
+.timeline span{text-align:center;padding:7px;border-radius:7px;font-weight:700;background:#f2f5f6;font-size:1.25rem}
+.timeline small{display:block;font-size:.78rem;letter-spacing:0;text-transform:none;font-weight:520}
+.timeline span.bad{color:#922338;background:#fce8e7}
+.timeline span.ok{color:#005741;background:#ddf4eb}
+.cardset{display:none}
+.check,.step span:first-child{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.check{padding:13px 0}.check+.check{border-top:1px solid var(--hair)}
+.check code{color:#155163;font-weight:600;background:#edf5f7;padding:5px 10px;border-radius:6px}
+.note{border-left:4px solid #b85a03;background:#fff6e5;color:#633500;padding:12px 17px;margin:10px 0 0}
+p+p{margin-top:10px}
+.steps{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:16px 0}
+.steps a{color:var(--ink);display:block;text-decoration:none;border:1px solid var(--hair);border-radius:10px;background:white;padding:18px 20px}
+.steps a strong{display:block;font-size:1.04em;text-decoration:underline;text-underline-offset:4px;color:#005a67;margin-bottom:8px}
+.steps a:hover{border-color:var(--good)}
+pre{white-space:pre-wrap;line-height:1.8;color:#d2eee6;background:var(--ink);padding:16px;border-radius:8px;overflow-wrap:anywhere}
+article h3{margin:14px 0 4px}
+@media(max-width:690px){.tablegraph{display:none}.cardset{display:block}.steps{grid-template-columns:1fr}
+.step{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.step+.step{border-top:1px solid var(--hair)}.step span:first-child{font-weight:700;color:#005a67}
+.step .bad{color:var(--bad)}.step .ok{color:var(--good)}
+.step span:last-child{font-size:.92em;color:var(--muted)}}
+@media print{.tablegraph{display:block}.cardset{display:none}pre{background:white;color:var(--ink)}}
+</style></head>
+<body><main>
+<div class="mast"><b>Regression evidence</b><span>Offline walkthrough · Fictional data</span></div>
+<header>
+<div class="eyebrow">VIEW-7 · Three packaged builds</div>
+<h1>Did the phone fix hold?</h1>
+<p>Yes, on the corrected build. A late response briefly showed an old stock count on phone. The same browser test caught the original defect and its deliberate return. The wide view passed every time.</p>
+<div class="badges"><p><strong>3</strong> builds</p><p><strong>2</strong> viewports</p><p><strong>1</strong> unchanged test plan</p></div>
+</header>
+<h2>What the phone displayed</h2>
+<article><div class="tablegraph">
+<div class="ticks"><span>Open a review</span><span>Before update</span><span>Reconnect</span><span>Late response</span></div>
+<a class="timeline" href="broken.html">
+        <strong>Original defect<small>r8 · failed</small></strong>
+        <span class="">r8<small>Qty 0</small></span><span class="">r9<small>Qty 3</small></span><span class="bad">r8<small>Qty 0</small></span></a><a class="timeline" href="fixed.html">
+        <strong>Corrected build<small>r9 · passed</small></strong>
+        <span class="">r8<small>Qty 0</small></span><span class="">r9<small>Qty 3</small></span><span class="ok">r9<small>Qty 3</small></span></a><a class="timeline" href="relapse.html">
+        <strong>Defect reintroduced<small>r10 · failed</small></strong>
+        <span class="">r8<small>Qty 0</small></span><span class="">r9<small>Qty 3</small></span><span class="bad">r8<small>Qty 0</small></span></a></div>
+<div class="cardset"><p>All three views started at revision 8 with zero items and reconnected at revision 9 with three items.</p><a class="step" href="broken.html">
+        <span>Original defect<b class="bad">failed</b></span>
+        <span>Phone after delay · revision 8, quantity 0</span></a><a class="step" href="fixed.html">
+        <span>Corrected build<b class="ok">passed</b></span>
+        <span>Phone after delay · revision 9, quantity 3</span></a><a class="step" href="relapse.html">
+        <span>Defect reintroduced<b class="bad">failed</b></span>
+        <span>Phone after delay · revision 8, quantity 0</span></a></div>
+<p class="note">The final screen can hide the defect. The test inspects the screen immediately after a delayed revision 8 arrives. It must still show revision 9 and three items.</p>
+</article>
+<div class="steps">
+<a href="disrupted.html"><strong>Investigate a delivery fault →</strong>Two copies of a wide result arrived. The phone report points to an older build. Find the missing current job.</a>
+<a href="fixed.html"><strong>Inspect the corrected build →</strong>Read six execution results, their evidence files and the exact claims established by each test.</a>
+</div>
+<h2>What a passing test actually proved</h2>
+<p>The corrected build supplies all the requested evidence. One passing test confirms that an older client rejects a changed payload. The release owner must decide how to handle the break.</p>
+<article><div class="check">
+         <div><strong>VIEW-7 · wide</strong>
+         <p class="muted">delayed response · inventory after reconnect</p></div>
+         <code>kept-current</code></div><div class="check">
+         <div><strong>VIEW-7 · phone</strong>
+         <p class="muted">delayed response · inventory after reconnect</p></div>
+         <code>kept-current</code></div><div class="check">
+         <div><strong>POST-4 · packaged</strong>
+         <p class="muted">lost acknowledgement · packaged service</p></div>
+         <code>applied-once</code></div><div class="check">
+         <div><strong>WORK-3 · packaged</strong>
+         <p class="muted">equivalent workload · three input rows</p></div>
+         <code>eligible-to-measure</code></div><div class="check">
+         <div><strong>API-1 · js</strong>
+         <p class="muted">old reader and new payload · strict-v1</p></div>
+         <code>break-detected</code></div><div class="check">
+         <div><strong>API-2 · js</strong>
+         <p class="muted">new reader and old payload · tolerant-v2</p></div>
+         <code>compatible</code></div></article>
+<h2>Reproduce the conclusion</h2>
+<article>
+<p>From the project root, use Python 3.13 or 3.14. Each command reads the saved local packets. It does not start the runners.</p>
+<pre>python app.py explain demo/disrupted
+python app.py prove demo/broken demo/fixed demo/relapse --case VIEW-7 --variant phone --checkpoint "late response" --defect stale-visible</pre>
+<p>Expect <code>review</code> for the delivery fault and <code>demonstrated</code> for the controlled comparison.</p>
+<details><summary>Original phone observations and test definitions</summary>
+<div class="detail">
+<p><a href="broken/phone-view.json">Original</a> · <a href="fixed/phone-view.json">Corrected</a> · <a href="relapse/phone-view.json">Reintroduced</a> · <a href="fixed/plan.json">Required matrix</a></p>
+<p class="muted">Recorded test definitions, SHA-256</p><code>9dcba0757b9041140b170caa497c63ac8bbe3a9a1ac208c6c49fc12443eba10a</code>
+</div></details>
+</article>
+<footer>Fictional captures for local evaluation. Release authorization stays with the owner.</footer>
+</main></body></html>

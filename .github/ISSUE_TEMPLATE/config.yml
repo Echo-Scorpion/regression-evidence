@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/Echo-Scorpion/regression-evidence/security/advisories/new
+    about: Use a private GitHub advisory for sensitive details.

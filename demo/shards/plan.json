@@ -1,0 +1,41 @@
+{
+  "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+  "generation": 1,
+  "required": [
+    {
+      "case": "VIEW-7",
+      "classname": "inventory",
+      "name": "keeps newest revision",
+      "slot": "part-1",
+      "suite": "screen.spec.cjs"
+    },
+    {
+      "case": "CONTROL",
+      "classname": "unrelated",
+      "name": "keeps newest revision",
+      "slot": "part-2",
+      "suite": "screen.spec.cjs"
+    }
+  ],
+  "revision": "r9",
+  "run": "sharded-lab",
+  "slots": [
+    {
+      "environment": "chromium-390x844",
+      "profile": "playwright-1.58.2-json",
+      "runner": "playwright",
+      "shard": "1/2",
+      "slot": "part-1",
+      "variant": "phone"
+    },
+    {
+      "environment": "chromium-390x844",
+      "profile": "playwright-1.58.2-json",
+      "runner": "playwright",
+      "shard": "2/2",
+      "slot": "part-2",
+      "variant": "phone"
+    }
+  ],
+  "test_sha256": "9dcba0757b9041140b170caa497c63ac8bbe3a9a1ac208c6c49fc12443eba10a"
+}

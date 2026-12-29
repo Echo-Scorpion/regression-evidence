@@ -1,0 +1,43 @@
+{
+  "events": [
+    {
+      "column": 3,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "test",
+      "level": 1,
+      "line": 12,
+      "name": "trace [phone]",
+      "result": "test:pass",
+      "skip": false,
+      "todo": false
+    },
+    {
+      "column": 1,
+      "failure": null,
+      "file": "stock.test.mjs",
+      "kind": "suite",
+      "level": 0,
+      "line": 11,
+      "name": "unrelated",
+      "result": "test:pass",
+      "skip": false,
+      "todo": false
+    }
+  ],
+  "format": "node-events-1",
+  "node": "25.2.1",
+  "summary": {
+    "counts": {
+      "cancelled": 0,
+      "failed": 0,
+      "passed": 1,
+      "skipped": 0,
+      "suites": 1,
+      "tests": 1,
+      "todo": 0,
+      "topLevel": 1
+    },
+    "success": true
+  }
+}

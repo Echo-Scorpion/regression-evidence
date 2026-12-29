@@ -1,0 +1,102 @@
+{
+  "artifact": "sample.zip",
+  "plan": "plan.json",
+  "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+  "runs": [
+    {
+      "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+      "environment": "chromium-1024x768",
+      "file": "wide.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r10",
+      "run": "lab-relapse",
+      "runner": "playwright",
+      "sha256": "2097d4cc0e079c761705a32e8be8e3fb54fd6a48068b479c62a98ec4d5f88f3a",
+      "shard": "1/1",
+      "slot": "wide",
+      "state": "finished",
+      "variant": "wide"
+    },
+    {
+      "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+      "environment": "chromium-390x844",
+      "file": "phone.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r10",
+      "run": "lab-relapse",
+      "runner": "playwright",
+      "sha256": "d926c4555c05d9c5d794d7c01f433c263f48144cce46566b122f64f6a88afd2e",
+      "shard": "1/1",
+      "slot": "phone",
+      "state": "finished",
+      "variant": "phone"
+    },
+    {
+      "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+      "environment": "python",
+      "file": "service.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+      "profile": "pytest-9.0.2-events-1",
+      "revision": "r10",
+      "run": "lab-relapse",
+      "runner": "pytest",
+      "sha256": "b2ee2caa259887b9efe3839dccf9df21c6ec7868a799ab514b69b7b156746fdb",
+      "shard": "1/1",
+      "slot": "service",
+      "state": "finished",
+      "variant": "packaged"
+    },
+    {
+      "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+      "environment": "node",
+      "file": "clients.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+      "profile": "vitest-4.0.18-observer-1",
+      "revision": "r10",
+      "run": "lab-relapse",
+      "runner": "vitest",
+      "sha256": "0c2ba5509a8a9fe61dd03d50e8cd4c7f991734c78422090a21e244356dbb7680",
+      "shard": "1/1",
+      "slot": "clients",
+      "state": "finished",
+      "variant": "js"
+    }
+  ],
+  "version": 2,
+  "witnesses": [
+    {
+      "file": "wide-view.json",
+      "sha256": "b7993d22349b42cbc3a92d2c5d691b3ea30a4e61cff0ab7e5b2bac755b3613d9"
+    },
+    {
+      "file": "phone-view.json",
+      "sha256": "1619284ff17a753ccd5280e175e612baa91ed3b6cdb92da4031892ba0868aed3"
+    },
+    {
+      "file": "service-recovery.json",
+      "sha256": "c5231b35570fe91628880e7ccbd4b7aed51a38f047448369a60ab6f1af2d04d6"
+    },
+    {
+      "file": "service-eligibility.json",
+      "sha256": "db3c080b5fe6e1f6cdcf3459e503d9714758be78f2679e5e5c4c20a343d4435a"
+    },
+    {
+      "file": "clients-strict.json",
+      "sha256": "f8431ff4654dcf53904c4d783281db4fd066b9ae27b6b2be54e4347b27f84648"
+    },
+    {
+      "file": "clients-reverse.json",
+      "sha256": "4d718fb17b5838e47009694c2592042b730c6c1e5460b912b78d618041f77a04"
+    }
+  ]
+}

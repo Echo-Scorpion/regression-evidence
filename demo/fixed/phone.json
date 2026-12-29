@@ -1,0 +1,64 @@
+{
+  "config": {
+    "shard": null,
+    "version": "1.58.2"
+  },
+  "errors": [],
+  "suites": [
+    {
+      "file": "screen.spec.cjs",
+      "specs": [],
+      "suites": [
+        {
+          "file": "screen.spec.cjs",
+          "specs": [
+            {
+              "file": "screen.spec.cjs",
+              "tests": [
+                {
+                  "expectedStatus": "passed",
+                  "projectName": "phone",
+                  "results": [
+                    {
+                      "retry": 0,
+                      "status": "passed",
+                      "workerIndex": 0
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "title": "keeps newest revision"
+            }
+          ],
+          "title": "inventory"
+        },
+        {
+          "file": "screen.spec.cjs",
+          "specs": [
+            {
+              "file": "screen.spec.cjs",
+              "tests": [
+                {
+                  "expectedStatus": "passed",
+                  "projectName": "phone",
+                  "results": [
+                    {
+                      "retry": 0,
+                      "status": "passed",
+                      "workerIndex": 0
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "title": "keeps newest revision"
+            }
+          ],
+          "title": "unrelated"
+        }
+      ],
+      "title": "screen.spec.cjs"
+    }
+  ]
+}

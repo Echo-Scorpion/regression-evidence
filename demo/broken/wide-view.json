@@ -1,0 +1,72 @@
+{
+  "attempt": 1,
+  "build": "f43148706d0522961bf6ece083d44e3773caddc26d71d91f3f2517c09f0f08c9",
+  "case": "VIEW-7",
+  "checkpoints": [
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 0,
+          "revision": 8
+        },
+        "quantity": 0,
+        "revision": 8,
+        "width": 1024
+      },
+      "id": "initial",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 3,
+        "revision": 9,
+        "width": 1024
+      },
+      "id": "reconnect",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 0,
+        "revision": 8,
+        "width": 1024
+      },
+      "id": "late response",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "displayed": {
+          "quantity": 3,
+          "revision": 9
+        },
+        "quantity": 3,
+        "revision": 9,
+        "width": 1024
+      },
+      "id": "settled",
+      "status": "passed"
+    }
+  ],
+  "disposition": "kept-current",
+  "generation": 1,
+  "kind": "replay",
+  "locator": "suites[0].suites[0].specs[0].tests[0].results[0]",
+  "plan_sha256": "e756971b9b28ed335c2a5d41cbbef792e66ecab0a2db3792ba7d21ea15bf8075",
+  "report_sha256": "2097d4cc0e079c761705a32e8be8e3fb54fd6a48068b479c62a98ec4d5f88f3a",
+  "revision": "r8",
+  "run": "lab-broken",
+  "scenario": "delayed response",
+  "slot": "wide",
+  "subject": "inventory after reconnect",
+  "variant": "wide",
+  "version": 1
+}

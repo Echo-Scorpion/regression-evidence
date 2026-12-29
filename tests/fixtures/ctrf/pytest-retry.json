@@ -1,0 +1,32 @@
+{
+  "specVersion": "1.0.0",
+  "results": {
+    "tool": {"name": "pytest"},
+    "summary": {"tests": 3, "passed": 1, "skipped": 2},
+    "tests": [
+      {
+        "name": "test_drawing.py::test_trace[wide]",
+        "suite": ["test_drawing.py"],
+        "parameters": {"size": 1024},
+        "status": "passed",
+        "retries": 1,
+        "flaky": true,
+        "retryAttempts": [{"status": "failed"}]
+      },
+      {
+        "name": "test_drawing.py::test_trace[phone]",
+        "suite": ["test_drawing.py"],
+        "parameters": {"size": 390},
+        "status": "skipped",
+        "retries": 0
+      },
+      {
+        "name": "test_drawing.py::test_known",
+        "suite": ["test_drawing.py"],
+        "status": "skipped",
+        "rawStatus": "xfailed",
+        "retries": 0
+      }
+    ]
+  }
+}

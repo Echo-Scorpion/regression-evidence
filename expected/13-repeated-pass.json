@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "case": "LOT-3",
+      "variant": "core",
+      "status": "passed",
+      "history": [
+        "passed",
+        "passed"
+      ]
+    }
+  ]
+}

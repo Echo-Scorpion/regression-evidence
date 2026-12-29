@@ -1,0 +1,115 @@
+{
+  "artifact": "sample.zip",
+  "plan": "plan.json",
+  "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+  "runs": [
+    {
+      "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+      "environment": "chromium-1024x768",
+      "file": "wide.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r9",
+      "run": "lab-fixed",
+      "runner": "playwright",
+      "sha256": "2097d4cc0e079c761705a32e8be8e3fb54fd6a48068b479c62a98ec4d5f88f3a",
+      "shard": "1/1",
+      "slot": "wide",
+      "state": "finished",
+      "variant": "wide"
+    },
+    {
+      "build": "f43148706d0522961bf6ece083d44e3773caddc26d71d91f3f2517c09f0f08c9",
+      "environment": "chromium-390x844",
+      "file": "phone.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r9",
+      "run": "lab-fixed",
+      "runner": "playwright",
+      "sha256": "9427357530b333063f3d49ec58c44f8a46cfbd1f0b3fcde52091e328b96e09ce",
+      "shard": "1/1",
+      "slot": "phone",
+      "state": "finished",
+      "variant": "phone"
+    },
+    {
+      "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+      "environment": "python",
+      "file": "service.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+      "profile": "pytest-9.0.2-events-1",
+      "revision": "r9",
+      "run": "lab-fixed",
+      "runner": "pytest",
+      "sha256": "b2ee2caa259887b9efe3839dccf9df21c6ec7868a799ab514b69b7b156746fdb",
+      "shard": "1/1",
+      "slot": "service",
+      "state": "finished",
+      "variant": "packaged"
+    },
+    {
+      "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+      "environment": "node",
+      "file": "clients.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+      "profile": "vitest-4.0.18-observer-1",
+      "revision": "r9",
+      "run": "lab-fixed",
+      "runner": "vitest",
+      "sha256": "0c2ba5509a8a9fe61dd03d50e8cd4c7f991734c78422090a21e244356dbb7680",
+      "shard": "1/1",
+      "slot": "clients",
+      "state": "finished",
+      "variant": "js"
+    },
+    {
+      "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+      "environment": "chromium-1024x768",
+      "file": "wide.json",
+      "generation": 1,
+      "history": "full",
+      "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+      "profile": "playwright-1.58.2-json",
+      "revision": "r9",
+      "run": "lab-fixed",
+      "runner": "playwright",
+      "sha256": "2097d4cc0e079c761705a32e8be8e3fb54fd6a48068b479c62a98ec4d5f88f3a",
+      "shard": "1/1",
+      "slot": "wide",
+      "state": "finished",
+      "variant": "wide"
+    }
+  ],
+  "version": 2,
+  "witnesses": [
+    {
+      "file": "wide-view.json",
+      "sha256": "7f866cae1d69d423b33cbc0902f16425d56ea093a64040a4f151a9f052725443"
+    },
+    {
+      "file": "service-recovery.json",
+      "sha256": "26b09c43b062b23db67edfb2d5e4a2211f03ed5110363f4b7541256b2cf2026f"
+    },
+    {
+      "file": "service-eligibility.json",
+      "sha256": "7e179d397cd814d880a12134e978562ebca7a66e58119135151855a47da0517f"
+    },
+    {
+      "file": "clients-strict.json",
+      "sha256": "0bfacf054d438094ef6eb4f2cad469141066fb97042f898d6c012d8de3bc0621"
+    },
+    {
+      "file": "clients-reverse.json",
+      "sha256": "a6032d5a6fa84d9fc462c669be2f3191b82c2567150d9960524dd7683171a800"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "config": {
+    "shard": {
+      "current": 2,
+      "total": 2
+    },
+    "version": "1.58.2"
+  },
+  "errors": [],
+  "stats": {
+    "expected": 1,
+    "flaky": 0,
+    "skipped": 0,
+    "unexpected": 0
+  },
+  "suites": [
+    {
+      "file": "screen.spec.cjs",
+      "specs": [],
+      "suites": [
+        {
+          "file": "screen.spec.cjs",
+          "specs": [
+            {
+              "file": "screen.spec.cjs",
+              "tests": [
+                {
+                  "expectedStatus": "passed",
+                  "projectName": "phone",
+                  "results": [
+                    {
+                      "retry": 0,
+                      "status": "passed",
+                      "workerIndex": 0
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "title": "keeps newest revision"
+            }
+          ],
+          "title": "unrelated"
+        }
+      ],
+      "title": "screen.spec.cjs"
+    }
+  ]
+}

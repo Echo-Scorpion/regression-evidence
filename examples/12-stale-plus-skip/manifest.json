@@ -1,0 +1,29 @@
+{
+  "revision": "v9",
+  "required": [
+    {
+      "case": "DRAW-2",
+      "runner": "browser",
+      "variant": "phone",
+      "suite": "drawing",
+      "classname": "Sheet",
+      "name": "stays current"
+    }
+  ],
+  "runs": [
+    {
+      "runner": "browser",
+      "variant": "phone",
+      "attempt": 1,
+      "revision": "v8",
+      "file": "run-1.xml"
+    },
+    {
+      "runner": "browser",
+      "variant": "phone",
+      "attempt": 1,
+      "revision": "v9",
+      "file": "run-2.xml"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "attempt": 1,
+  "build": "00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b",
+  "case": "WORK-3",
+  "checkpoints": [
+    {
+      "evidence": {
+        "left": [
+          [
+            "P",
+            1
+          ],
+          [
+            "Q",
+            2
+          ],
+          [
+            "R",
+            4
+          ]
+        ],
+        "right": [
+          [
+            "P",
+            1
+          ],
+          [
+            "Q",
+            2
+          ],
+          [
+            "R",
+            4
+          ]
+        ]
+      },
+      "id": "same workload",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "quantity": 7,
+        "rows": 3
+      },
+      "id": "known control",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "quantity": 7,
+        "rows": 3
+      },
+      "id": "candidate output",
+      "status": "passed"
+    }
+  ],
+  "disposition": "eligible-to-measure",
+  "generation": 1,
+  "kind": "benchmark",
+  "locator": "sessions[0].events[3,4,5]",
+  "plan_sha256": "627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0",
+  "report_sha256": "b2ee2caa259887b9efe3839dccf9df21c6ec7868a799ab514b69b7b156746fdb",
+  "revision": "r10",
+  "run": "lab-relapse",
+  "scenario": "equivalent workload",
+  "slot": "service",
+  "subject": "three input rows",
+  "variant": "packaged",
+  "version": 1
+}

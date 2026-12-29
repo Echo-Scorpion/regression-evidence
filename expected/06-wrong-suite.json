@@ -1,0 +1,11 @@
+{
+  "status": "review",
+  "checks": [
+    {
+      "case": "DRAW-2",
+      "variant": "wide",
+      "status": "missing",
+      "history": []
+    }
+  ]
+}

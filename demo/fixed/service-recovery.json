@@ -1,0 +1,50 @@
+{
+  "attempt": 1,
+  "build": "29d02ddcff498f39aec6a1e98b9801bdbbf820ee805e7ea3873c578802e4ec14",
+  "case": "POST-4",
+  "checkpoints": [
+    {
+      "evidence": {
+        "ids": [
+          "command-A"
+        ],
+        "qty": 3,
+        "revision": 9
+      },
+      "id": "reply lost after commit",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "quantity": 3,
+        "revision": 9
+      },
+      "id": "restart and retry",
+      "status": "passed"
+    },
+    {
+      "evidence": {
+        "ids": [
+          "command-A"
+        ],
+        "qty": 3,
+        "revision": 9
+      },
+      "id": "one durable effect",
+      "status": "passed"
+    }
+  ],
+  "disposition": "applied-once",
+  "generation": 1,
+  "kind": "recovery",
+  "locator": "sessions[0].events[0,1,2]",
+  "plan_sha256": "8c2e6cd54281aba0bf77bb5b91e50f576d020263e1f04473f9b48d6566107357",
+  "report_sha256": "b2ee2caa259887b9efe3839dccf9df21c6ec7868a799ab514b69b7b156746fdb",
+  "revision": "r9",
+  "run": "lab-fixed",
+  "scenario": "lost acknowledgement",
+  "slot": "service",
+  "subject": "packaged service",
+  "variant": "packaged",
+  "version": 1
+}

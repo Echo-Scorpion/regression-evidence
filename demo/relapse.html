@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Review required · r10 · Regression evidence</title><style>
+:root{font-family:ui-sans-serif,system-ui,"Segoe UI",sans-serif;color:#182f3c;background:#f3f5f5;
+--ink:#112e3e;--muted:#456070;--hair:#d2dddf;--good:#006b58;--warn:#8c4700;--bad:#a02934}
+*{box-sizing:border-box}body{margin:0;font-size:16px;line-height:1.55}
+main{max-width:1060px;margin:auto;padding:34px clamp(16px,4vw,48px) 60px}
+header{background:var(--ink);color:white;border-radius:14px;padding:clamp(20px,4vw,40px)}
+aside,h2,summary,.mast,.badges{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mast{justify-content:space-between;margin-bottom:24px;font-size:.9rem;font-weight:650}
+.mast b:before{content:'✓';display:inline-grid;place-items:center;width:24px;height:24px;
+background:var(--good);color:white;border-radius:7px;margin-right:9px}
+small,.eyebrow{font-weight:650;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+header .eyebrow{color:#afd9d3}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.95rem,4vw,2.9rem);letter-spacing:-.035em;line-height:1.14;margin:8px 0 16px}
+h2{font-size:1.12rem;letter-spacing:-.015em;margin:28px 0 12px}
+h3{font-size:1rem}header p{color:#d3e3e9}main,code{overflow-wrap:anywhere}
+.badges{margin-top:23px;gap:16px 32px} .badges strong{font-size:1.5rem;color:white;margin-right:5px}
+article,details,.panel{background:white;border:1px solid var(--hair);border-radius:10px;margin:10px 0;padding:17px 20px}
+summary{cursor:pointer}summary:after{content:'+';font-size:1.2rem;margin-left:auto}
+details[open]>summary:after{content:'−'}
+summary:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #3781bc;outline-offset:4px}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.86rem}code{font-weight:500}
+aside{border-left:4px solid #bc6e25;background:#fff4df;color:#663700;padding:12px 15px;margin:8px 0}
+.pill{display:inline-block;padding:3px 10px;background:#fcebd4;color:var(--warn);font-weight:700;
+border-radius:5px;font-size:.80rem;text-transform:uppercase;letter-spacing:.025em}
+.passed{background:#d9f2eb;color:var(--good)}.failed,.ambiguous{background:#ffe8e6;color:var(--bad)}
+.title{font-weight:700}.muted,footer{color:var(--muted);font-size:.92rem}
+.detail{border-top:1px solid var(--hair);padding-top:14px;margin-top:14px}
+.detail p{margin:8px 0}.event{padding:8px 12px;background:#f4f7f8;margin-top:5px;border-radius:6px}
+.claim{border-left:3px solid #bc6e25;padding:5px 16px;margin-top:14px;background:#fff8ec}
+.claim.supported{border-color:var(--good);background:#eff8f5}
+.claim p,.claim h3{margin:.35em 0}.claim h3{font-size:.93rem}
+.provenance{display:grid;gap:8px;margin-top:14px;padding:14px 18px}
+.provenance code{font-size:.82rem}.meta{color:#456070;margin-top:.5em;font-size:.88rem}
+.file{display:grid;grid-template-columns:1fr 3fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.file:last-child{border-bottom:0}.file code{min-width:0}
+summary .focus{font-size:.92rem;font-weight:600;color:var(--ink);margin-left:auto}
+summary .focus + span{margin-left:0}details>summary:after{margin-left:0}summary .title{flex-grow:1}
+footer{margin-top:28px}footer p{margin:.5em 0}
+@media(max-width:620px){.mast{gap:4px} main{padding-top:18px}summary code{flex-basis:100%}
+article,details{padding:14px}.badges{gap:10px}.file{grid-template-columns:1fr;gap:2px}
+summary .focus{margin-left:0}}
+@media print{body,header,main,header p,header .eyebrow,.badges strong{color:#172d37;background:white}
+main,header{padding:0}summary:after{display:none}details,article{break-inside:avoid}details>*{display:block}}
+</style>
+</head><body><main><div class="mast"><b>Regression evidence</b><span>Offline review</span></div>
+<header><div class="eyebrow">Revision r10 · Build 00609b344041</div><h1>Review required</h1>
+<p>Each result is checked against the required identity and target. The release decision stays with its owner.</p>
+<div class="badges"><p><strong>5/6</strong> clean executions</p>
+<p><strong>5/6</strong> supported claims</p><p><strong>1</strong> outstanding executions</p>
+<p><strong>1</strong> additional findings</p></div></header><div class='panel provenance'><code>Run lab-relapse · generation 1 · artifact matched supplied bytes</code><code>Build SHA-256 · 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b</code></div><p class='meta'>Read each observed claim before acting. A successful detection test may confirm a defect.</p><h2>Packet and behavioral findings</h2><aside><b>claim-blocked</b> VIEW-7 / phone · delayed response requires kept-current</aside><h2>Needs investigation · 1</h2><details open><summary><span class="pill failed">failed</span>
+<span class="title">VIEW-7 · phone</span>
+<code>playwright</code><span class="focus">stale-visible</span></summary><div class="detail">
+<code>playwright / phone / screen.spec.cjs / inventory / keeps newest revision</code><p class="meta">Slot phone · shard 1/1 · chromium-390x844 · playwright-1.58.2-json</p>
+<p>Investigate the final failure on this target. <span class="muted">Execution · result recorded</span></p><div class="event"><code>phone.json · suites[0].suites[0].specs[0].tests[0].results[0] · attempt 1 · failed · r10 · build 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b · phone · failed</code></div><div class='claim blocked'><h3>Claim · blocked</h3><p>replay · delayed response · inventory after reconnect</p><p>Required kept-current · observed stale-visible</p><p>Verified · initial, reconnect</p><p>Failed · late response</p><p>Outstanding · settled</p><p>Source · phone-view.json</p></div></div></details><h2>Supported checks · 5</h2><details open><summary><span class="pill passed">passed</span>
+<span class="title">VIEW-7 · wide</span>
+<code>playwright</code><span class="focus">kept-current</span></summary><div class="detail">
+<code>playwright / wide / screen.spec.cjs / inventory / keeps newest revision</code><p class="meta">Slot wide · shard 1/1 · chromium-1024x768 · playwright-1.58.2-json</p>
+<p>All recorded attempts passed. <span class="muted">Execution · result recorded</span></p><div class="event"><code>wide.json · suites[0].suites[0].specs[0].tests[0].results[0] · attempt 1 · passed · r10 · build 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b · wide</code></div><div class='claim supported'><h3>Claim · supported</h3><p>replay · delayed response · inventory after reconnect</p><p>Required kept-current · observed kept-current</p><p>Verified · initial, reconnect, late response, settled</p><p>Source · wide-view.json</p></div></div></details><details open><summary><span class="pill passed">passed</span>
+<span class="title">POST-4 · packaged</span>
+<code>pytest</code><span class="focus">applied-once</span></summary><div class="detail">
+<code>pytest / packaged / pytest / check_service.py / check_service.py::test_recover</code><p class="meta">Slot service · shard 1/1 · python · pytest-9.0.2-events-1</p>
+<p>All recorded attempts passed. <span class="muted">Execution · result recorded</span></p><div class="event"><code>service.json · sessions[0].events[0,1,2] · attempt 1 · passed · r10 · build 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b · service · Setup, call and teardown passed</code></div><div class='claim supported'><h3>Claim · supported</h3><p>recovery · lost acknowledgement · packaged service</p><p>Required applied-once · observed applied-once</p><p>Verified · reply lost after commit, restart and retry, one durable effect</p><p>Source · service-recovery.json</p></div></div></details><details open><summary><span class="pill passed">passed</span>
+<span class="title">WORK-3 · packaged</span>
+<code>pytest</code><span class="focus">eligible-to-measure</span></summary><div class="detail">
+<code>pytest / packaged / pytest / check_service.py / check_service.py::test_workload</code><p class="meta">Slot service · shard 1/1 · python · pytest-9.0.2-events-1</p>
+<p>All recorded attempts passed. <span class="muted">Execution · result recorded</span></p><div class="event"><code>service.json · sessions[0].events[3,4,5] · attempt 1 · passed · r10 · build 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b · service · Setup, call and teardown passed</code></div><div class='claim supported'><h3>Claim · supported</h3><p>benchmark · equivalent workload · three input rows</p><p>Required eligible-to-measure · observed eligible-to-measure</p><p>Verified · same workload, known control, candidate output</p><p>Source · service-eligibility.json</p></div></div></details><details open><summary><span class="pill passed">passed</span>
+<span class="title">API-1 · js</span>
+<code>vitest</code><span class="focus">break-detected</span></summary><div class="detail">
+<code>vitest / js / contract.test.mjs / compatibility / strict v1 reads candidate</code><p class="meta">Slot clients · shard 1/1 · node · vitest-4.0.18-observer-1</p>
+<p>All recorded attempts passed. <span class="muted">Execution · result recorded</span></p><div class="event"><code>clients.json · rows[0] · attempt 1 · passed · r10 · build 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b · clients</code></div><div class='claim supported'><h3>Claim · supported</h3><p>api · old reader and new payload · strict-v1</p><p>Required break-detected · observed break-detected</p><p>Verified · passing control, rejected payload</p><p>Source · clients-strict.json</p></div></div></details><details open><summary><span class="pill passed">passed</span>
+<span class="title">API-2 · js</span>
+<code>vitest</code><span class="focus">compatible</span></summary><div class="detail">
+<code>vitest / js / contract.test.mjs / compatibility / candidate reads v1</code><p class="meta">Slot clients · shard 1/1 · node · vitest-4.0.18-observer-1</p>
+<p>All recorded attempts passed. <span class="muted">Execution · result recorded</span></p><div class="event"><code>clients.json · rows[1] · attempt 1 · passed · r10 · build 00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b · clients</code></div><div class='claim supported'><h3>Claim · supported</h3><p>api · new reader and old payload · tolerant-v2</p><p>Required compatible · observed compatible</p><p>Verified · passing control, accepted payload</p><p>Source · clients-reverse.json</p></div></div></details><h2>Reproduction record</h2><article><p class='muted'>SHA-256 of each referenced file</p><p class='event'><code>Verifier 0.1.0 · policy release-1 · plan 627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0</code></p><p class='event'><code>Test definitions 9dcba0757b9041140b170caa497c63ac8bbe3a9a1ac208c6c49fc12443eba10a</code></p><div class='file'><b>clients-reverse.json</b><code>4d718fb17b5838e47009694c2592042b730c6c1e5460b912b78d618041f77a04</code></div><div class='file'><b>clients-strict.json</b><code>f8431ff4654dcf53904c4d783281db4fd066b9ae27b6b2be54e4347b27f84648</code></div><div class='file'><b>clients.json</b><code>0c2ba5509a8a9fe61dd03d50e8cd4c7f991734c78422090a21e244356dbb7680</code></div><div class='file'><b>manifest.json</b><code>ed7de3e1645764576fbf287de931bfdf0157d32f1086eaf30abbb62aba71a05b</code></div><div class='file'><b>phone-view.json</b><code>1619284ff17a753ccd5280e175e612baa91ed3b6cdb92da4031892ba0868aed3</code></div><div class='file'><b>phone.json</b><code>d926c4555c05d9c5d794d7c01f433c263f48144cce46566b122f64f6a88afd2e</code></div><div class='file'><b>plan.json</b><code>627a31c981406e2aebe77f6293a827e7e774ba9b6f8381021c7e6357c9f4c1a0</code></div><div class='file'><b>sample.zip</b><code>00609b34404147885b2bcaaae531a1ba851884a8c6136ee703f57b91a3218c2b</code></div><div class='file'><b>service-eligibility.json</b><code>db3c080b5fe6e1f6cdcf3459e503d9714758be78f2679e5e5c4c20a343d4435a</code></div><div class='file'><b>service-recovery.json</b><code>c5231b35570fe91628880e7ccbd4b7aed51a38f047448369a60ab6f1af2d04d6</code></div><div class='file'><b>service.json</b><code>b2ee2caa259887b9efe3839dccf9df21c6ec7868a799ab514b69b7b156746fdb</code></div><div class='file'><b>wide-view.json</b><code>b7993d22349b42cbc3a92d2c5d691b3ea30a4e61cff0ab7e5b2bac755b3613d9</code></div><div class='file'><b>wide.json</b><code>2097d4cc0e079c761705a32e8be8e3fb54fd6a48068b479c62a98ec4d5f88f3a</code></div></article><footer>Evidence only. Release authorization stays with the owner.</footer></main></body></html>
